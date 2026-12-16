@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "COSc latent viewer: forest and shrubland classes of COSc 2023 in the latent spaces of six Earth observation foundation models"
+abstract: "Exploratory web viewer that links UMAP and t-SNE projections of the embeddings of six pixel-level Earth observation foundation models (TESSERA, AlphaEarth, Presto, OlmoEarth, TESSERA v2, Galileo) to a map, for the eucalyptus, other broadleaves, maritime pine and shrubland classes of COSc 2023 in Sentinel-2 tile 29TNE (Portugal), with pure and border pixels. Developed for a master's dissertation in Artificial Intelligence and Data Science at the University of Coimbra."
+authors:
+  - given-names: Filipe
+    family-names: de Castro Oliveira
+    affiliation: University of Coimbra
+version: 1.0.0
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/ficast/cosc-latent-viewer"
+url: "https://cosc-latent-viewer.vercel.app"
+keywords:
+  - Earth observation
+  - foundation models
+  - latent space
+  - embeddings
+  - data visualization
+  - Sentinel-2
+  - Acacia dealbata
+  - forest species
